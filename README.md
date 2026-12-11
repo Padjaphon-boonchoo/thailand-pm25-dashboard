@@ -2,9 +2,9 @@
 
 Analysis and interactive dashboard of PM2.5 air pollution across 12 Thai provinces, from August 2022 to today, plus a live map of 180+ government monitoring stations.
 
-**Live demo:** _coming soon (Streamlit Community Cloud)_
+**Live demo: [thailand-pm25.streamlit.app](https://thailand-pm25.streamlit.app)**
 
-![Average PM2.5 by month and region](docs/monthly_by_region.png)
+[![Dashboard screenshot](docs/dashboard.png)](https://thailand-pm25.streamlit.app)
 
 ## Why this project
 
@@ -20,6 +20,8 @@ Every dry season, PM2.5 haze covers much of Thailand and people ask the same que
 | Days above the Thai standard | Dry-season daily cycle |
 |---|---|
 | ![Days above standard](docs/days_above_standard.png) | ![Hourly profile](docs/hourly_profile.png) |
+
+![Average PM2.5 by month and region](docs/monthly_by_region.png)
 
 Full analysis: [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb)
 
@@ -45,7 +47,7 @@ Thresholds: Thailand's 24-hour PM2.5 standard of 37.5 µg/m³ (in force since Ju
 
 ## Tech stack
 
-Python 3.12 · pandas · Plotly · Streamlit · Jupyter · matplotlib / seaborn · uv
+Python 3.12 · pandas · Plotly · Streamlit · Jupyter · matplotlib / seaborn · uv · deployed on Streamlit Community Cloud
 
 ## Project structure
 
